@@ -1,0 +1,1 @@
+# AI-Based-Gesture-to-Speech-Communication-System2.O
